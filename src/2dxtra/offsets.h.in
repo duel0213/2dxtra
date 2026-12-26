@@ -194,8 +194,11 @@ struct offsets
     std::uint8_t* CUSTOM_AUDIO_LAYER_GAIN = nullptr;
     std::uint8_t* CUSTOM_AUDIO_LOAD = nullptr;
     std::uint8_t* CUSTOM_AUDIO_NAMES = nullptr;
+    std::uint8_t* AUDIO_QUEUE_FLUSH = nullptr;
+    std::uint8_t* AUDIO_READ_SD9 = nullptr;
+    std::uint8_t* AUDIO_FREE_BUFFER = nullptr;
 
-    // NoSave (_ns) score and clear-rate support
+    // DOUBLE BATTLE score and clear-rate support
     std::uint8_t* GETRANK_RESP_FN = nullptr;      // parses music.getrank response XML
     std::uint8_t* GETRANKSUB_RESP_FN = nullptr;   // parses music.getranksub response XML
     std::uint8_t* CRATE_RESP_FN = nullptr;        // parses music.crate response XML
